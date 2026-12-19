@@ -1,0 +1,49 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files & OS artifacts
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+eda_outputs/
+
+# IDE configuration
+.vscode/
+.idea/
+.antigravity/
+*.swp
+*.swo
+
+# Credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+secrets/
+
+# Original assessment datasets, scorer & PDFs (excluded from public GitHub; kept locally if needed)
+/train-test.csv
+/train_test.csv
+/validation.csv
+/validation-predictions-template.csv
+/validation_predictions_template.csv
+/december-chart-inputs.csv
+/data/
+/score.py
+/freight-rate-ml-assessment-1-.pdf
+/FINAL_MODEL_REPORT.pdf
